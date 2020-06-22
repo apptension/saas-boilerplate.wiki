@@ -46,15 +46,15 @@ deploy:
 
 Open `infra/cdk/lib/stacks/env/ci/ciPipeline.ts` file and edit `configureEnv` function:
 ```ts
-    private configureEnv(pipeline: Pipeline, props: CiPipelineProps) {
-        // ...
+private configureEnv(pipeline: Pipeline, props: CiPipelineProps) {
+    // ...
 
-        new ServerlessCiConfig(this, "<CHANGE_ME>Config", {
-            name: '<CHANGE_ME>',
-            envSettings: props.envSettings,
-            buildStage,
-            deployStage,
-            inputArtifact: sourceOutputArtifact,
-        });
-    }
+    new ServerlessCiConfig(this, "<CHANGE_ME>Config", {
+        name: '<CHANGE_ME>',
+        envSettings: props.envSettings,
+        buildStage,
+        deployStage,
+        inputArtifact: sourceOutputArtifact,
+    });
+}
 ```
