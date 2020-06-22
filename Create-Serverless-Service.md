@@ -1,4 +1,4 @@
-# Configure `serverless.yml` file
+## Configure `serverless.yml` file
 Your service's name should start with `PROJECT_NAME` environment variable.
 
 ```yml
@@ -18,7 +18,7 @@ functions:
 
 ```
 
-# Configure `Makefile`
+## Configure `Makefile`
 Make sure you include the `base.mk` file so that all environment variables are correctly set up and base rules are defined. There're four required rules that you have to define:
 * `install` – Install any dependencies required for build step
 * `install-deploy` – Install any dependencies required for deploy step
@@ -42,7 +42,7 @@ deploy:
 	$(AWS_VAULT) sls deploy --stage $(ENV_STAGE);
 ```
 
-# Configure CI/CD steps
+## Configure CI/CD steps
 
 Open `infra/cdk/lib/stacks/env/ci/ciPipeline.ts` file and edit `configureEnv` function:
 ```ts
@@ -64,7 +64,7 @@ Update CI pipeline
 make deploy-infra-ci
 ```
 
-# Configure `Makefile` in the project's root directory
+## Configure `Makefile` in the project's root directory
 Add build step to `build` rule.
 ```
 build:
