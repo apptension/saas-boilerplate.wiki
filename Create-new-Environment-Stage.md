@@ -1,4 +1,4 @@
-# Add env stage configuration to `.awsboilerplate.json` 
+# Configure `.awsboilerplate.json` 
 
 ```json
 {
