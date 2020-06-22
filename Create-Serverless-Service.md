@@ -2,7 +2,7 @@
 Your service's name should start with `PROJECT_NAME` environment variable.
 
 ```yml
-service: "${env:PROJECT_NAME}-<SERVICE_NAME>"
+service: "${env:PROJECT_NAME}-<CHANGE_ME>"
 
 provider:
   name: aws
@@ -36,7 +36,7 @@ install:
 install-deploy: install
 
 build:
-	@echo "Test <SERVICE_NAME>"
+	@echo "Test <CHANGE_ME>"
 
 deploy:
 	$(AWS_VAULT) sls deploy --stage $(ENV_STAGE);
@@ -49,8 +49,8 @@ Open `infra/cdk/lib/stacks/env/ci/ciPipeline.ts` file and edit `configureEnv` fu
 private configureEnv(pipeline: Pipeline, props: CiPipelineProps) {
         // ...
 
-        new ServerlessCiConfig(this, "<SERVICE_NAME>Config", {
-            name: '<SERVICE_NAME>',
+        new ServerlessCiConfig(this, "<CHANGE_ME>Config", {
+            name: '<CHANGE_ME>',
             envSettings: props.envSettings,
             buildStage,
             deployStage,
