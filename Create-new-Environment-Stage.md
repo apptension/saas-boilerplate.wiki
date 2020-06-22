@@ -1,4 +1,7 @@
-# Configure `.awsboilerplate.json` 
+## Variables:
+- `<ENV_STAGE_NAME>` – change this to the name of your environment (e.g. `dev`, `staging`, `qa`)
+
+## Configure `.awsboilerplate.json` 
 
 ```json
 {
@@ -20,4 +23,10 @@
   }
 }
 
+```
+
+## Run 
+
+```shell script
+make deploy-stage-infra ENV_STAGE=<ENV_STAGE_NAME>
 ```
