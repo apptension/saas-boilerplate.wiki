@@ -81,5 +81,5 @@ deploy-stage-app:
 
 Deploy the app
 ```shell script
-make `deploy-stage-app`
+make deploy-stage-app
 ```
