@@ -77,7 +77,7 @@ Add deployment step to `deploy-stage-app` rule.
 deploy-stage-app:
 	# ...
 	$(MAKE) -C services/<CHANGE_ME> deploy
-
+```
 
 Deploy the app
 ```shell script
