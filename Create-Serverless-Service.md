@@ -59,6 +59,11 @@ private configureEnv(pipeline: Pipeline, props: CiPipelineProps) {
 }
 ```
 
+Update CI pipeline
+```shell script
+make deploy-infra-ci
+```
+
 # Configure `Makefile` in the project's root directory
 Add build step to `build` rule.
 ```
@@ -72,3 +77,9 @@ Add deployment step to `deploy-stage-app` rule.
 deploy-stage-app:
 	# ...
 	$(MAKE) -C services/<CHANGE_ME> deploy
+
+
+Deploy the app
+```shell script
+make `deploy-stage-app`
+```
