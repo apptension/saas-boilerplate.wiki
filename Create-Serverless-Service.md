@@ -59,7 +59,15 @@ private configureEnv(pipeline: Pipeline, props: CiPipelineProps) {
 }
 ```
 
-# Configure `Makefile` in project's root directory
+# Configure `Makefile` in the project's root directory
+Add build step to `build` rule.
+```
+build:
+	# ...
+	$(MAKE) -C services/<CHANGE_ME> build
+```
+
+Add deployment step to `deploy-stage-app` rule.
 ```
 deploy-stage-app:
 	# ...
