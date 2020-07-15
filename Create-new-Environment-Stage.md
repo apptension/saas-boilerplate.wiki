@@ -1,25 +1,26 @@
 ## Variables:
 - `<ENV_STAGE_NAME>` – change this to the name of your environment (e.g. `dev`, `staging`, `qa`)
 
-## Configure `.awsboilerplate.json` 
+## Run `make create-env` command
 
+## Create a new env configuration file
+```sh
+make create-env
+```
+
+
+This command will create following file named `.awsboilerplate.<ENV_STAGE_NAME>.json`:
 ```json
 {
-  "envConfig": {
-    "<ENV_STAGE_NAME>": {
-      "hostedZone": {
-        "id": "<HOSTED_ZONE_ID>",
-        "name": "<DOMAIN_NAME>"
-      },
-      "certificate": "<APP_CERT_ARN>",
-      "cloudFrontCertificate": "<CLOUD_FRONT_CERT_ARN>",
-      "domains": {
-        "adminPanel": "admin.dev.<DOMAIN_NAME>",
-        "api": "api.dev.<DOMAIN_NAME>",
-        "webApp": "app.dev.<DOMAIN_NAME>",
-        "www": "www.dev.<DOMAIN_NAME>"
-      }
-    }
+  "hostedZone": {
+    "id": "<HOSTED_ZONE_ID>",
+    "name": "<HOSTED_ZONE_NAME>"
+  },
+  "domains": {
+    "adminPanel": "admin.<DOMAIN_NAME>",
+    "api": "api.<DOMAIN_NAME>",
+    "webApp": "app.<DOMAIN_NAME>",
+    "www": "www.<DOMAIN_NAME>"
   }
 }
 
