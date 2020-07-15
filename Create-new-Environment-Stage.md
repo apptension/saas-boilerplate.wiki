@@ -24,7 +24,7 @@ This command will create following file named `.awsboilerplate.<ENV_STAGE_NAME>.
 
 ```
 
-## Deploy new environments infrastructure 
+## Deploy infrastructure of the new environment
 
 ```shell script
 make deploy-stage-infra ENV_STAGE=<ENV_STAGE_NAME>
