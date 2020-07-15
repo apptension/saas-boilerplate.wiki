@@ -29,3 +29,8 @@ This command will create following file named `.awsboilerplate.<ENV_STAGE_NAME>.
 ```shell script
 make deploy-stage-infra ENV_STAGE=<ENV_STAGE_NAME>
 ```
+
+This command will deploy
+* Main CDK stack
+* CI CDK stack
+* Helper functions
