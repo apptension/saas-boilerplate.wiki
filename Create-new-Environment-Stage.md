@@ -1,8 +1,6 @@
 ## Variables:
 - `<ENV_STAGE_NAME>` – change this to the name of your environment (e.g. `dev`, `staging`, `qa`)
 
-## Run `make create-env` command
-
 ## Create a new env configuration file
 ```sh
 make create-env
